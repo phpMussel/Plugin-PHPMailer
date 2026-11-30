@@ -7,12 +7,12 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Chinese language data (last modified: 2026.09.14).
+# This file: Chinese language data (last modified: 2026.11.30).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
-# content is likely to change as the features and functionality supported by
-# the project changes, it doesn't make sense for me to spend money for
+# content is likely to change as the features and functionality supported by the
+# project changes, it doesn't make sense for me to spend money for
 # translations. Because I'm the sole author/developer/maintainer for the
 # project and I'm not a ployglot, any translations I produce are very likely to
 # contain errors. Sorry, but realistically, that won't ever change. If you find
@@ -25,22 +25,22 @@
 ##/
 
 config:
- phpmailer: {"zh-Hans": "PHPMailer的配置（用于双因素身份验证和电子邮件通知）。", "zh-Hant": "PHPMailer的配置（用於雙重認證和電子郵件通知）。"}
- phpmailer_add_reply_to_address: {"zh-Hans": "通过SMTP发送电子邮件时引用的回复地址。", "zh-Hant": "通過SMTP發送電子郵件時引用的回复地址。"}
- phpmailer_add_reply_to_name: {"zh-Hans": "通过SMTP发送电子邮件时引用的回复姓名。", "zh-Hant": "通過SMTP發送電子郵件時引用的回複姓名。"}
- phpmailer_enable_notifications: {"zh-Hans": "如果要在阻止上传时通过电子邮件收到通知，请在此处指定收件人电子邮件地址。", "zh-Hant": "如果要在阻止上傳時通過電子郵件收到通知，請在此處指定收件人電子郵件地址。"}
- phpmailer_enable_two_factor: {"zh-Hans": "该指令确定是否将2FA用于前端帐户。", "zh-Hant": "該指令確定是否將2FA用於前端帳戶。"}
- phpmailer_event_log: {"zh-Hans": "用于记录与PHPMailer相关的所有事件的文件。 指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄與PHPMailer相關的所有事件的檔案。 指定一個檔案名稱，或留空以禁用。"}
- phpmailer_host: {"zh-Hans": "用于出站电子邮件的SMTP主机。", "zh-Hant": "用於出站電子郵件的SMTP主機。"}
- phpmailer_password: {"zh-Hans": "通过SMTP发送电子邮件时使用的密码。", "zh-Hant": "通過SMTP發送電子郵件時使用的密碼。"}
- phpmailer_port: {"zh-Hans": "用于出站电子邮件的端口号。 标准=587。", "zh-Hant": "用於出站電子郵件的連接埠號。 標準=587。"}
- phpmailer_set_from_address: {"zh-Hans": "通过SMTP发送电子邮件时引用的发件人地址。", "zh-Hant": "通過SMTP發送電子郵件時引用的發件人地址。"}
- phpmailer_set_from_name: {"zh-Hans": "通过SMTP发送电子邮件时引用的发件人姓名。", "zh-Hant": "通過SMTP發送電子郵件時引用的發件人姓名。"}
+ phpmailer: {"zh-Hans": "PHPMailer 配置（用于双因素认证和电子邮件通知）。", "zh-Hant": "PHPMailer 設定（用於雙因素驗證和電子郵件通知）。"}
+ phpmailer_add_reply_to_address: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的回复地址。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的回覆地址。"}
+ phpmailer_add_reply_to_name: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的回复名称。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的回覆名稱。"}
+ phpmailer_enable_notifications: {"zh-Hans": "如果要在上传被阻止时通过电子邮件收到通知，请在此处指定收件人的电子邮件地址。", "zh-Hant": "如果要在上傳被阻止時透過電子郵件收到通知，請在此處指定收件人的電子郵件地址。"}
+ phpmailer_enable_two_factor: {"zh-Hans": "此指令决定是否对前端帐户使用 2FA。", "zh-Hant": "此指令決定是否對前端帳戶使用 2FA。"}
+ phpmailer_event_log: {"zh-Hans": "用于记录与 PHPMailer 相关的所有事件的文件。请指定一个文件名，或留空以禁用。", "zh-Hant": "用於記錄與 PHPMailer 相關的所有事件的檔案。請指定一個檔案名稱，或留空以停用。"}
+ phpmailer_host: {"zh-Hans": "用于外发电子邮件的 SMTP 主机。", "zh-Hant": "用於外寄電子郵件的 SMTP 主機。"}
+ phpmailer_password: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的密码。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的密碼。"}
+ phpmailer_port: {"zh-Hans": "用于外发电子邮件的端口号。 默认 = 587。", "zh-Hant": "用於外寄電子郵件的連接埠號。 預設 = 587。"}
+ phpmailer_set_from_address: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的发件人地址。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的寄件人地址。"}
+ phpmailer_set_from_name: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的发件人名称。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的寄件人名稱。"}
  phpmailer_skip_auth_process:
-  zh-Hans: "将此指令设置为<code>true</code>会指示PHPMailer跳过通过SMTP发送电子邮件时通常会发生的正常身份验证过程。 应该避免这种情况，因为跳过此过程可能会将出站电子邮件暴露给MITM攻击，但在此过程阻止PHPMailer连接到SMTP服务器的情况下可能是必要的。"
-  zh-Hant: "將此指令設置為<code>true</code>會指示PHPMailer跳過通過SMTP發送電子郵件時通常會發生的正常身份驗證過程。 應該避免這種情況，因為跳過此過程可能會將出站電子郵件暴露給MITM攻擊，但在此過程阻止PHPMailer連接到SMTP服務器的情況下可能是必要的。"
- phpmailer_smtp_auth: {"zh-Hans": "此指令确定是否对SMTP会话进行身份验证（通常应该保持不变）。", "zh-Hant": "此指令確定是否對SMTP會話進行身份驗證（通常應該保持不變）。"}
- phpmailer_smtp_secure: {"zh-Hans": "通过SMTP发送电子邮件时使用的协议（TLS或SSL）。", "zh-Hant": "通過SMTP發送電子郵件時使用的協定（TLS或SSL）。"}
- phpmailer_username: {"zh-Hans": "通过SMTP发送电子邮件时使用的用户名。", "zh-Hant": "通過SMTP發送電子郵件時使用的使用者名稱。"}
+  zh-Hans: "将此指令设为 <code>true</code> 会指示 PHPMailer 跳过通过 SMTP 发送电子邮件时通常会发生的正常认证过程。 应当避免这样做，因为跳过此过程可能会使外发电子邮件暴露在 MITM 攻击之下；但在此过程导致 PHPMailer 无法连接到 SMTP 服务器的情况下，可能有必要这样做。"
+  zh-Hant: "將此指令設為 <code>true</code> 會指示 PHPMailer 跳過透過 SMTP 傳送電子郵件時通常會發生的正常驗證過程。 應當避免這樣做，因為跳過此過程可能會使外寄電子郵件暴露在 MITM 攻擊之下；但在此過程導致 PHPMailer 無法連接到 SMTP 伺服器的情況下，可能有必要這樣做。"
+ phpmailer_smtp_auth: {"zh-Hans": "此指令决定是否对 SMTP 会话进行身份验证（通常无需更改）。", "zh-Hant": "此指令決定是否對 SMTP 工作階段進行驗證（通常無需變更）。"}
+ phpmailer_smtp_secure: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的协议（TLS 或 SSL）。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的通訊協定（TLS 或 SSL）。"}
+ phpmailer_username: {"zh-Hans": "通过 SMTP 发送电子邮件时使用的用户名。", "zh-Hant": "透過 SMTP 傳送電子郵件時使用的使用者名稱。"}
 response:
- Email successfully sent to %s: {"zh-Hans": "电子邮件已成功发送至“%s”。", "zh-Hant": "電子郵件已成功發送至『%s』。"}
+ Email successfully sent to %s: {"zh-Hans": "电子邮件已成功发送至“%s”。", "zh-Hant": "電子郵件已成功傳送至「%s」。"}

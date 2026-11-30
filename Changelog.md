@@ -88,3 +88,7 @@ __*Why "v3.0.0" instead of "v1.0.0?"*__ Because the linker is intended for use w
 ### v3.1.17
 
 - [2026.11.08]: Added PHP 8.6 to workflows.
+
+### v3.2.0
+
+- [2026.12.01]: Updated the composer.json requires and suggests. Updated the mapLanguage method.

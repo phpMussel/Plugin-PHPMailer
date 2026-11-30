@@ -8,7 +8,7 @@
  * License: GNU/GPLv2
  * @see LICENSE.txt
  *
- * This file: PHPMailer-phpMussel linker (last modified: 2026.03.18).
+ * This file: PHPMailer-phpMussel linker (last modified: 2026.12.01).
  */
 
 namespace phpMussel\PHPMailer;
@@ -269,19 +269,17 @@ class Linker
      */
     private function mapLanguage(string $Language): string
     {
-        if ($Language === 'zh' || $Language === 'zh-CN' || $Language === 'zh-SG') {
+        if ($Language === 'zh-Hans') {
             $Language = 'zh_cn';
-        } elseif ($Language === 'zh-TW' || $Language === 'zh-HK' || $Language === 'zh-MO') {
-            $Language = 'zh';
+        } elseif ($Language === 'pt-BR') {
+            $Language = 'pt_br';
+        } elseif (($DPos = \strpos($Language, '-')) !== false) {
+            $Language = \substr($Language, 0, $DPos);
         }
-        $Try = \sprintf(
-            __DIR__ . '%1$s..%1$s..%1$s..%1$sphpmailer%1$sphpmailer%1$slanguage%1$sphpmailer.lang-%2$s.php',
-            \DIRECTORY_SEPARATOR,
-            $Language
-        );
-        if (\is_readable($Try) && \is_file($Try)) {
-            return $Language;
+        if ($Language === '') {
+            return '';
         }
-        return '';
+        $Try = \sprintf(__DIR__ . '%1$s..%1$s..%1$s..%1$sphpmailer%1$sphpmailer%1$slanguage%1$sphpmailer.lang-%2$s.php', \DIRECTORY_SEPARATOR, $Language);
+        return \is_readable($Try) && \is_file($Try) ? $Language : '';
     }
 }
