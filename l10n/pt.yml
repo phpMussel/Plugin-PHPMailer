@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Portuguese language data (last modified: 2026.09.24).
+# This file: Portuguese language data (last modified: 2026.12.04).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -34,7 +34,7 @@ config:
  phpmailer_enable_two_factor: "Esta diretiva determina se deve usar 2FA para contas front-end."
  phpmailer_event_log:
   pt-BR: "Um arquivo para registrar todos os eventos em relação ao PHPMailer. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
-  pt-PT: "Um arquivo para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um arquivo, ou deixe em branco para desabilitar."
+  pt-PT: "Um ficheiro para registar todos os eventos em relação ao PHPMailer. Especifique o nome de um ficheiro, ou deixe em branco para desabilitar."
  phpmailer_host:
   pt-BR: "O host SMTP a ser usado para e-mail de saída."
   pt-PT: "O host SMTP a utilizar para o e-mail de saída."
