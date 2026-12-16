@@ -7,7 +7,7 @@
 # License: GNU/GPLv2
 # @see LICENSE.txt
 #
-# This file: Dutch language data (last modified: 2026.12.14).
+# This file: Dutch language data (last modified: 2026.12.15).
 #
 # Regarding translations: My native language is English. Because this is a free
 # and open-source hobby project which generates zero income, and translatable
@@ -29,8 +29,8 @@ config:
  phpmailer_add_reply_to_address: "Het antwoordadres voor het verzenden van e-mail via SMTP."
  phpmailer_add_reply_to_name: "De antwoordnaam voor het verzenden van e-mail via SMTP."
  phpmailer_enable_notifications: "Als u via e-mail op de hoogte wilt worden gehouden wanneer een upload wordt geblokkeerd, geeft u hier het e-mailadres van de ontvanger op."
- phpmailer_enable_two_factor: "Deze richtlijn bepaalt of 2FA wordt gebruikt voor frontend-accounts."
- phpmailer_event_log: "Een bestand voor het loggen van alle evenementen met betrekking tot PHPMailer. Geef een bestandsnaam, of laat leeg om uit te schakelen."
+ phpmailer_enable_two_factor: "Deze richtlijn bepaalt of 2FA wordt gebruikt voor accounts van de front-end."
+ phpmailer_event_log: "Een bestand voor het loggen van alle evenementen met betrekking tot PHPMailer. Geef een bestandsnaam op, of laat leeg om uit te schakelen."
  phpmailer_host: "De SMTP-host dat moet worden gebruikt voor uitgaande e-mail."
  phpmailer_password: "Het wachtwoord voor het verzenden van e-mail via SMTP."
  phpmailer_port: "Het poortnummer dat moet worden gebruikt voor uitgaande e-mail. Standaard = 587."
